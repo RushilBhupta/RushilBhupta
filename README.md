@@ -6,6 +6,15 @@ I combine statistical reasoning, machine learning, and programming to solve real
 
 [LinkedIn](https://www.linkedin.com/in/rushil-bhupta/) · [Repositories](https://github.com/RushilBhupta?tab=repositories)
 
+## Featured projects
+
+| Project | Methods and verified results |
+| --- | --- |
+| **[Bayesian Treasury Yield Modeling](https://github.com/RushilBhupta/bayesian-treasury-yield-modeling)** (STAT 431, group project) | Dynamic Nelson–Siegel model, 10 maturities, 120 months. PyMC, hierarchical AR(1), NUTS, prior/posterior predictive analysis. Improved maximum MCMC R-hat from 1.32 to 1.00 (rounded) and minimum bulk ESS from 11 to 1,258 through regularization. |
+| **[Wholesale Customer Analytics & Segmentation](https://github.com/RushilBhupta/wholesale-customer-analytics)** (STAT 448) | SAS analysis of 440 customers. Binary logistic regression (in-sample AUC 0.966), multinomial regression, Gamma GLM, Ward and K-means clustering (3 segments, 40.91% of standardized log-spending variation explained). |
+
+Both repositories include documented source code, data references, methodology, selected aggregate results and visualizations. The full course reports and raw datasets are not redistributed.
+
 ## Technical skills
 
 | Area | Tools and methods |
@@ -16,14 +25,12 @@ I combine statistical reasoning, machine learning, and programming to solve real
 | Machine learning | Predictive modeling, classification, Random Forest, SVM |
 | Data workflow | Jupyter Notebook, Git, data cleaning, visualization and reproducible analysis |
 
-## Selected graduate and undergraduate projects
+## Additional academic projects
 
-These are academic project summaries; full reports, code, and datasets are not necessarily public yet.
+These are summaries of coursework; source code is not yet published here.
 
 | Project | Methods / results |
 | --- | --- |
-| **Bayesian Treasury Yield Modeling** (STAT 431) | Hierarchical dynamic Nelson–Siegel model across 10 U.S. Treasury maturities and 120 monthly observations; Python, PyMC, AR(1), MCMC, convergence diagnostics |
-| **Wholesale Customer Segmentation** (STAT 448) | SAS; analysis of 440 customers, logistic regression and clustering; in-sample classification AUC of 0.966 |
 | **Illinois Campus Cluster Usage Analysis** (STAT 427) | Analyzed 6M+ SLURM job records in Python, examining workload concentration and resource allocation |
 | **County-Level Life Expectancy Prediction** (STAT 425) | Regression analysis across approximately 1,160 counties; approximately 87% explained variance and test RMSE of 1.47 years |
 | **Bootstrap Confidence Intervals** (STAT 428) | Monte Carlo simulation and comparison of bootstrap confidence interval methods, including BCa |
@@ -34,8 +41,8 @@ These are academic project summaries; full reports, code, and datasets are not n
 - **University of Illinois Urbana-Champaign** — M.S. Statistics, Analytics concentration (expected December 2027)
 - **Vellore Institute of Technology** — B.Tech Computer Science, IoT specialization (2025)
 
-## Currently available on GitHub
+## Earlier learning
 
 - [Data Science Fundamentals Notebook](https://github.com/RushilBhupta/DataScienceNotebook) — introductory data science concepts and Jupyter/Python exercises.
 
-My current focus is expanding this portfolio with documented statistical modeling and machine learning work that can be shared publicly. I welcome connections with fellow Illini, data scientists, and university recruiters.
+I welcome connections with fellow Illini, data scientists, and university recruiters.
